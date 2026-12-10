@@ -20,7 +20,7 @@ heroImage: "../../assets/blog/gta-vi-is-here-kinda/hero-image.png"
 
 طبق آمار سایت [پورت واچر vi](https://portwatch-vi.xyz/) که وضعیت اجرای GTA VI روی PC رو رصد میکنه، پیشرفت کلی بین ۶ بیلد رتبه‌بندی‌شده و ۴٬۳۷۵ تستر به **۹۰.۲ درصد** رسیده و بازی رسما به مرحله Playable وارد شده.
 
-![[~/Pictures/Blog/GTA-VI/reports-all.jpg]]
+![وضعیت اجرا روی PC](/images/gta-vi-is-here-kinda/reports-all.jpg)
 
 در حال حاضر بهترین بیلد موجود مال **LarpCity** (`larpcity/larp`) هست که هم روی Windows و هم روی Linux (با کارت‌های NVIDIA و AMD) اجرا میشه و تست‌هاش با Ray Tracing خاموش و رزولوشن 1440p آپ‌اسکیل‌شده به 4K (بدون Frame Generation) ثبت شدن. خلاصه وضعیت این بیلد بین ۶۲۷ تستر اینطوری بوده:
 
